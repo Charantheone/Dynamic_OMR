@@ -1,0 +1,19 @@
+# .gitignore
+node_modules/
+dist/
+dist-renderer/
+dist-electron/
+release/
+.vite/
+*.log
+.env
+.env.*
+python-engine/.venv/
+python-engine/__pycache__/
+python-engine/**/__pycache__/
+python-engine/build/
+python-engine/dist/
+*.pyc
+.pytest_cache/
+.DS_Store
+Thumbs.db

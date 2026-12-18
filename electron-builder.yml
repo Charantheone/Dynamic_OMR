@@ -1,0 +1,24 @@
+app:
+  name: Dynamic OMR Evaluation System
+  appId: com.omr.evaluation
+  productName: Dynamic OMR Evaluation System
+  directories:
+    output: release
+    buildResources: resources
+  files:
+    - dist-renderer/**
+    - dist-electron/**
+    - package.json
+  extraResources:
+    - from: python-engine/dist/omr-engine
+      to: python-engine
+      filter:
+        - "**/*"
+  win:
+    target:
+      - nsis
+    artifactName: "${productName}-Setup-${version}.${ext}"
+  nsis:
+    oneClick: false
+    perMachine: false
+    allowToChangeInstallationDirectory: true
