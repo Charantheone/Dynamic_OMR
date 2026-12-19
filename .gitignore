@@ -17,3 +17,25 @@ python-engine/dist/
 .pytest_cache/
 .DS_Store
 Thumbs.db
+
+# Local application data
+data/
+Backups/
+Logs/
+Temp/
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Python runtime
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Generated OMR files
+Generated/
+Processed/
+Rejected/
